@@ -1,4 +1,4 @@
-Welcome to the Veebileht5od-m wiki!
+Tere tulemast Veebileht5odöm wiki-sse!
 
 See repositoorium on loodud Sissejuhatus erialasse aine veebilehe projekti raames. 
 
