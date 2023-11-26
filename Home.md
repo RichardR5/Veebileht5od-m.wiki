@@ -6,6 +6,6 @@ Me oleme rühm 5oDöm, rühma liikmeteks on Richard-Sven Rivik, Hans Kristjan K�
 
 
 Tahame teha veebilehe, mis aitab alustada programmeerimiskeele õppimist. Loome veebilehe populaarsematest programmeerimiskeeltest ning
-koondame kokku erinevad õppematerjalid. Pealehekülg sisaldab infot neljast
+koondame kokku erinevad õppematerjalid. Pealehekülg sisaldab valikmenüüd neljast
 programmeerimiskeelest (Python, HTML, Java, SQL) ning iga keele kohta on olemas
 alamlehekülg, kus võimalik selle kohta rohkem infot saada.
