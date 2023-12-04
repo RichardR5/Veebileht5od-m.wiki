@@ -1,8 +1,11 @@
-### Tere tulemast rühma 5oDöm wiki-sse!
+### Tere tulemast rühma 5oDöm veebilehe wiki-sse!
 
 See repositoorium on loodud Sissejuhatus erialasse aine veebilehe projekti raames. 
 
-Me oleme rühm 5oDöm, rühma liikmeteks on Richard-Sven Rivik, Hans Kristjan Käärik ja Uku Konsap.
+## Rühma liikmed
+Richard-Sven Rivik
+Hans Kristjan Käärik
+Uku Konsap.
 
 
 Tahame teha veebilehe, mis aitab alustada programmeerimiskeele õppimist. Loome veebilehe populaarsematest programmeerimiskeeltest ning
