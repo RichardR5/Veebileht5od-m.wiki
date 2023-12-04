@@ -13,4 +13,4 @@ koondame kokku erinevad õppematerjalid. Pealehekülg sisaldab valikmenüüd nel
 programmeerimiskeelest (Python, HTML, Java, SQL) ning iga keele kohta on olemas
 alamlehekülg, kus võimalik selle kohta rohkem infot saada.
 
-###[Veebilehele saad siit!](https://kodu.ut.ee/~richardr/Veebileht5od-m/esileht.html)
+[Veebilehele saad siit!](https://kodu.ut.ee/~richardr/Veebileht5od-m/esileht.html)
