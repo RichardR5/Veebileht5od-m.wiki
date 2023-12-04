@@ -1,4 +1,4 @@
-Tere tulemast rühma 5oDöm wiki-sse!
+### Tere tulemast rühma 5oDöm wiki-sse!
 
 See repositoorium on loodud Sissejuhatus erialasse aine veebilehe projekti raames. 
 
