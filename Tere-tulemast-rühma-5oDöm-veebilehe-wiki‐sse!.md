@@ -1,5 +1,3 @@
-# Tere tulemast rühma 5oDöm veebilehe wiki-sse!
-
 See repositoorium on loodud Sissejuhatus erialasse aine veebilehe projekti raames. 
 
 ### Rühma liikmed
